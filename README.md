@@ -8,7 +8,7 @@
 
 ![示例：青釉与秋梨](examples/result/painting.png)
 
-*`examples/result/` 是对 `examples/still-life.png` 的真实输出：2288 笔，RGB MAE 2.38，PSNR 37.773 dB，亮度 SSIM 0.95252 —— 画面里没有一个像素是从原图贴回来的。*
+*`examples/result/` 是对 `examples/still-life.png` 的真实输出（1.1.0 重跑）：3531 笔，RGB MAE 2.027，PSNR 39.551 dB，亮度 SSIM 0.95831 —— 画面里没有一个像素是从原图贴回来的。*
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "metric_version": "1",
+  "metric_version": "2",
   "input_px": [
     512,
     384
@@ -12,31 +12,64 @@
     448,
     336
   ],
-  "stroke_count": 2288,
+  "underpaint_analysis_px": [
+    448,
+    336
+  ],
+  "detail_analysis_px": [
+    512,
+    384
+  ],
+  "plan_stages": [
+    "大关系 · 铺底",
+    "色块 · 搭形",
+    "体积 · 转面",
+    "边缘 · 刻画",
+    "重音 · 收笔",
+    "形边 · 贴形补色",
+    "锐边 · 顺势勾线",
+    "微部 · 高光与发丝"
+  ],
+  "stroke_count": 3531,
   "fill_count": 0,
-  "score_bytes": 168322,
-  "natural_duration_s": 469.839,
-  "rgb_mae": 2.38,
-  "rgb_rmse": 3.295,
-  "psnr_db": 37.773,
+  "score_bytes": 212893,
+  "natural_duration_s": 563.96,
+  "rgb_mae": 2.027,
+  "rgb_rmse": 2.685,
+  "psnr_db": 39.551,
   "exact_match": false,
-  "luma_ssim_block8": 0.95252,
+  "luma_ssim_block8": 0.95831,
   "ssim_evaluation_long_side": 512,
-  "edge_rgb_mae": 5.775,
-  "flat_rgb_mae": 2.182,
-  "edge_strength_ratio": 0.7985,
+  "native_luma_ssim_block8": 0.95831,
+  "edge_rgb_mae": 3.111,
+  "flat_rgb_mae": 1.965,
+  "edge_strength_ratio": 0.9289,
+  "outer_5pct_rgb_mae": 1.683,
+  "border_band_px": {
+    "x": 26,
+    "y": 20
+  },
+  "side_5pct_rgb_mae": {
+    "top": 1.558,
+    "bottom": 1.726,
+    "left": 1.69,
+    "right": 1.714
+  },
   "brush_counts": {
     "bristle": 6,
     "filbert": 215,
     "flat": 173,
     "glaze": 224,
-    "liner": 1670
+    "liner": 2913
   },
   "stage_counts": {
     "大关系 · 铺底": 173,
     "色块 · 搭形": 260,
     "体积 · 转面": 400,
     "边缘 · 刻画": 845,
-    "重音 · 收笔": 610
+    "重音 · 收笔": 610,
+    "形边 · 贴形补色": 215,
+    "锐边 · 顺势勾线": 449,
+    "微部 · 高光与发丝": 579
   }
 }
