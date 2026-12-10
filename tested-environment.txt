@@ -1,0 +1,4 @@
+# Versions used for the reference output on Windows x64, CPython 3.14.0.
+numpy==2.5.1
+Pillow==13.0.0
+imageio-ffmpeg==0.8.1

@@ -1,0 +1,14 @@
+Proprietary — All Rights Reserved
+================================
+
+Copyright (c) 2026 keminoco-beep. All rights reserved.
+
+This software and its documentation are made public for viewing, evaluation and
+technical discussion only. No license, express or implied, is granted to copy,
+modify, distribute, sublicense or sell this software or any part of it.
+
+If you would like to use it commercially, contribute, or redistribute it,
+contact keminoco@outlook.com to agree on terms first.
+
+Third-party runtime dependencies (NumPy, Pillow, imageio-ffmpeg, Tk) are not
+included in this repository and remain under their own licenses.
