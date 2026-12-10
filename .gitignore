@@ -8,3 +8,4 @@ venv/
 my-painting/
 *.fpaint.gz
 !examples/result/painting.fpaint.gz
+!examples/frozen-v1/painting.fpaint.gz

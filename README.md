@@ -157,6 +157,8 @@ atelier/
 │   └── __main__.py      CLI
 ├── comfy_node/          ComfyUI 自定义节点
 ├── examples/            合成输入、生成脚本、真实输出
+│   ├── result/          1.1.0 的真实输出（每次发版重跑）
+│   └── frozen-v1/       1.0.0 的冻结产物，test_v1 用它守住回放契约
 ├── tests/               34 项单元/回归测试
 ├── 使用说明.txt          面向用户的中文说明
 └── pyproject.toml
